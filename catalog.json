@@ -14,6 +14,17 @@
       "channel": "stable"
     },
     {
+      "id": "mediahub",
+      "name": "影视助手",
+      "version": "1.0.0",
+      "summary": "影视助手：按剧名/季/文件夹归类片库，继续观看，调用系统同款播放器",
+      "bundle": "bundles/mediahub-1.0.0.bundle.zip",
+      "signature": "bundles/mediahub-1.0.0.bundle.zip.sig",
+      "sha256": "0398dc6b29aac0fda1738f73bee27c73fa4120e1b6a4409060161a18191e2356",
+      "icon": "icons/mediahub.png",
+      "channel": "stable"
+    },
+    {
       "id": "nasmonitor",
       "name": "性能监控",
       "version": "1.0.2",
@@ -47,5 +58,5 @@
       "channel": "stable"
     }
   ],
-  "generatedAt": 1797667915
+  "generatedAt": 1797670512
 }
