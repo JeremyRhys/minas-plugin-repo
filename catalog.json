@@ -25,6 +25,17 @@
       "channel": "stable"
     },
     {
+      "id": "quarkdrive",
+      "name": "夸克网盘",
+      "version": "1.4.0",
+      "summary": "夸克网盘：NAS 目录增量备份 + 网盘文件下载（扫码登录/断点续传/定时）",
+      "bundle": "bundles/quarkdrive-1.4.0.bundle.zip",
+      "signature": "bundles/quarkdrive-1.4.0.bundle.zip.sig",
+      "sha256": "ea64a94675cc42fa1efc8c72d691d965521015e793010433a2fd3299f1a86741",
+      "icon": "icons/quarkdrive.png",
+      "channel": "stable"
+    },
+    {
       "id": "swapmanager",
       "name": "Swap 管理",
       "version": "1.0.1",
@@ -36,5 +47,5 @@
       "channel": "stable"
     }
   ],
-  "generatedAt": 1795438756
+  "generatedAt": 1797608239
 }

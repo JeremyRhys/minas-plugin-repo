@@ -11,12 +11,14 @@
 | 源码仓库 | `https://github.com/JeremyRhys/minas-plugin-repo` |
 | 公钥指纹（SHA-256） | `0d92c24c7b96ff55a068058d8cfd6c80dc494f2698dcbf6dbe2eeae06bdf63e1` |
 | 签名算法 | ECDSA P-256 + SHA-256（分离签名） |
-| 插件 | `nasmonitor` 1.0.2 性能监控 · `swapmanager` 1.0.1 Swap 管理 |
+| 插件 | `hacenter` 1.1.4 HA 控制中心 · `nasmonitor` 1.0.2 性能监控 · `quarkdrive` 1.4.0 夸克网盘 · `swapmanager` 1.0.1 Swap 管理 |
 
 > 指纹以 `repository-public.sha256` 为准。别人添加时看到的第一串指纹必须和这里**逐字一致**，否则不要确认。
 
 ## 插件说明
 
+- **夸克网盘（quarkdrive）**：扫码/Cookie 登录夸克网盘；网盘浏览、下载到 NAS（16MB 有界 Range × 8 条 keep-alive 连接，断点续传、暂停/继续、删除任务）；NAS 目录 → 夸克增量备份（手动/间隔/每日定时）；手机/桌面统一头部（返回/关闭）与自愈；下载目录仅限「我的文件（文件 App 可见）」与「公共目录（所有 NAS 用户可见）」。
+- **HA 控制中心（hacenter）**：把 Home Assistant 集成进全部应用（设备级列表、主开关打分、扫地机/空调汉化）。
 - **性能监控（nasmonitor）**：CPU/内存/温度/磁盘/网络/硬盘健康实时看板，异常自动标红；没启用 Swap 的设备不显示该区块。
 - **Swap 管理（swapmanager）**：给 4GB 内存的 NAS 加 Swap 兜底，避免 OOM 杀掉中枢网关；一键创建 1/2/4GB、启停、删除，设置 swappiness，自动开机自启。
 
@@ -66,4 +68,4 @@ icons/<id>.png            插件图标
 
 - 包是声明式 `bundle-v1`：只有 `manifest.json` / `runtime/` / `ui/` / `icon/` / `config/<service>` / `config/<nginx>`，没有安装 shell。
 - 商店安装前会校验：catalog 签名 → 包 SHA-256 → 包签名 → manifest 规则 → 健康检查，任一步失败自动回滚。
-- 本仓库只包含「性能监控」，安装后是独立应用，不依赖系统中心，也不会覆盖它。
+- 仓库内各插件安装后都是独立应用，不依赖系统中心，也不会互相覆盖；安装前会校验清单签名、包 SHA-256、包签名与健康检查，失败自动回滚。
