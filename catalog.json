@@ -16,11 +16,11 @@
     {
       "id": "mediahub",
       "name": "影视库",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "summary": "影视库：按剧名/季/文件夹归类片库，继续观看，调用系统同款播放器",
-      "bundle": "bundles/mediahub-1.0.3.bundle.zip",
-      "signature": "bundles/mediahub-1.0.3.bundle.zip.sig",
-      "sha256": "3b76ff1787386fb9051d3a7db8c25dc9c108cadc72564ac83cc17c7b6b559026",
+      "bundle": "bundles/mediahub-1.0.4.bundle.zip",
+      "signature": "bundles/mediahub-1.0.4.bundle.zip.sig",
+      "sha256": "45b9a7d91c1e238db92eca44a3310dc25960f2562d358014fcee2ffea3f2bfda",
       "icon": "icons/mediahub.png",
       "channel": "stable"
     },
@@ -58,5 +58,5 @@
       "channel": "stable"
     }
   ],
-  "generatedAt": 1798290150
+  "generatedAt": 1798291260
 }
