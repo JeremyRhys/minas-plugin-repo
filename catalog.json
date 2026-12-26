@@ -38,11 +38,11 @@
     {
       "id": "quarkdrive",
       "name": "夸克网盘",
-      "version": "1.6.0",
-      "summary": "夸克网盘：NAS 目录增量备份 + 网盘文件下载（自动归类影视/音乐、搜索排序、扫码登录/断点续传/定时）",
-      "bundle": "bundles/quarkdrive-1.6.0.bundle.zip",
-      "signature": "bundles/quarkdrive-1.6.0.bundle.zip.sig",
-      "sha256": "6119d6a29c8a724f1b11d09c686e098cf9d004ff3cdf98f746235157ac7f0013",
+      "version": "1.6.1",
+      "summary": "夸克网盘：NAS 目录增量备份 + 网盘文件下载（自动归类影视/音乐、搜索排序、已传输标记、扫码登录/断点续传/定时）",
+      "bundle": "bundles/quarkdrive-1.6.1.bundle.zip",
+      "signature": "bundles/quarkdrive-1.6.1.bundle.zip.sig",
+      "sha256": "a14709d78688a59d584db0f6fb81545b269dafbae116333f09eca8d1425fcaa4",
       "icon": "icons/quarkdrive.png",
       "channel": "stable"
     },
@@ -58,5 +58,5 @@
       "channel": "stable"
     }
   ],
-  "generatedAt": 1798291260
+  "generatedAt": 1798291744
 }
