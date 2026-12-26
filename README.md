@@ -11,13 +11,13 @@
 | 源码仓库 | `https://github.com/JeremyRhys/minas-plugin-repo` |
 | 公钥指纹（SHA-256） | `0d92c24c7b96ff55a068058d8cfd6c80dc494f2698dcbf6dbe2eeae06bdf63e1` |
 | 签名算法 | ECDSA P-256 + SHA-256（分离签名） |
-| 插件 | `hacenter` 1.1.4 HA 控制中心 · `mediahub` 1.0.2 影视助手 · `nasmonitor` 1.0.2 性能监控 · `quarkdrive` 1.5.0 夸克网盘 · `swapmanager` 1.0.1 Swap 管理 |
+| 插件 | `hacenter` 1.1.4 HA 控制中心 · `mediahub` 1.0.3 影视库 · `nasmonitor` 1.0.2 性能监控 · `quarkdrive` 1.5.0 夸克网盘 · `swapmanager` 1.0.1 Swap 管理 |
 
 > 指纹以 `repository-public.sha256` 为准。别人添加时看到的第一串指纹必须和这里**逐字一致**，否则不要确认。
 
 ## 插件说明
 
-- **影视助手（mediahub）**：只读「我的文件 / 媒体库」，按剧名 · 季 · 文件夹归类片库（例如 死神·千年血战篇 的 4 季 50 集不再散成「其他」）；合并官方影视已刮削的海报/评分/时长/播放进度；支持继续观看；优先调用宿主同款原生播放器（桌面 openvideo / 手机·TV videoWall_playVideo），网页播放器兜底；投影仪/TV 方向键导航。
+- **影视库（mediahub，原「影视助手」；1.0.3 起显示名缩短为 3 字以适配桌面端图标格宽度）**：只读「我的文件 / 媒体库」，按剧名 · 季 · 文件夹归类片库（例如 死神·千年血战篇 的 4 季 50 集不再散成「其他」）；合并官方影视已刮削的海报/评分/时长/播放进度；支持继续观看；优先调用宿主同款原生播放器（桌面 openvideo / 手机·TV videoWall_playVideo），网页播放器兜底；投影仪/TV 方向键导航。
 - **夸克网盘（quarkdrive）**：扫码/Cookie 登录夸克网盘；网盘浏览、下载到 NAS（16MB 有界 Range × 8 条 keep-alive 连接，断点续传、暂停/继续、删除任务）；NAS 目录 → 夸克增量备份（手动/间隔/每日定时）；手机/桌面统一头部（返回/关闭）与自愈；下载/备份本地目录仅限「我的文件（文件 App 可见）」下的目录（根目录或子目录）。
 - **HA 控制中心（hacenter）**：把 Home Assistant 集成进全部应用（设备级列表、主开关打分、扫地机/空调汉化）。
 - **性能监控（nasmonitor）**：CPU/内存/温度/磁盘/网络/硬盘健康实时看板，异常自动标红；没启用 Swap 的设备不显示该区块。

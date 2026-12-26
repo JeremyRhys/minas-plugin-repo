@@ -15,12 +15,12 @@
     },
     {
       "id": "mediahub",
-      "name": "影视助手",
-      "version": "1.0.2",
-      "summary": "影视助手：按剧名/季/文件夹归类片库，继续观看，调用系统同款播放器",
-      "bundle": "bundles/mediahub-1.0.2.bundle.zip",
-      "signature": "bundles/mediahub-1.0.2.bundle.zip.sig",
-      "sha256": "9e5e7973a53eb0bd7ad0e99283d0947c650c53dffd51d0f7502f7fbdfd2c541e",
+      "name": "影视库",
+      "version": "1.0.3",
+      "summary": "影视库：按剧名/季/文件夹归类片库，继续观看，调用系统同款播放器",
+      "bundle": "bundles/mediahub-1.0.3.bundle.zip",
+      "signature": "bundles/mediahub-1.0.3.bundle.zip.sig",
+      "sha256": "3b76ff1787386fb9051d3a7db8c25dc9c108cadc72564ac83cc17c7b6b559026",
       "icon": "icons/mediahub.png",
       "channel": "stable"
     },
@@ -58,5 +58,5 @@
       "channel": "stable"
     }
   ],
-  "generatedAt": 1797670796
+  "generatedAt": 1798289449
 }
